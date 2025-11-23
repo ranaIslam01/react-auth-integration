@@ -1,0 +1,15 @@
+@import 'tailwindcss';
+
+.active{
+   color: bisque;
+   background-color: orange;
+   padding: 10px 20px;
+   border-radius: 10px;
+   transition: 0.2s ease-in;
+}
+.active:hover{
+   color: beige;
+   background-color: olivedrab;
+   transition: 0.2s ease-in-out;
+
+}
